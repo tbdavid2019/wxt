@@ -64,7 +64,7 @@
     },
     "overrides": {
       "minimatch": "11.0.10",
-      "node-forge": "1.4.3",
+      "node-forge": "1.4.4",
       "seroval": "1.6.11",
       "happy-dom": "21.0.4",
       "postcss-selector-parser": "7.1.6",
@@ -100,7 +100,8 @@
       "esbuild": "0.25.0",
       "deepmerge": "npm:@stackline/deepmerge@1.1.0",
       "extract-zip": "npm:@electron-internal/extract-zip@1.0.6",
-      "cross-spawn": "7.1.1"
+      "cross-spawn": "7.1.1",
+      "glob": "14.0.6"
     }
   }
 }
