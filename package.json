@@ -63,6 +63,7 @@
       "markdown-it-footnote": "patches/markdown-it-footnote.patch"
     },
     "overrides": {
+      "css-what": "8.1.0",
       "minimatch": "11.0.10",
       "node-forge": "1.4.4",
       "seroval": "1.6.11",
